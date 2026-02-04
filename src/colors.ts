@@ -54,6 +54,7 @@ const generateColorShades = (baseColor: string): ColorShades => ({
 
 export const black = "#000000";
 export const white = "#ffffff";
+export const transparent = "#00000000";
 export const slate = generateColorShades("#64748b");
 export const gray = generateColorShades("#6b7280");
 export const zinc = generateColorShades("#71717a");
