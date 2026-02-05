@@ -3,8 +3,8 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "dev": "tsx watch src/build.ts",
-    "build": "tsx src/build.ts",
+    "dev": "tsx watch src/build.ts -o ~/.config/zed/themes/",
+    "build": "tsx src/build.ts -o ~/.config/zed/themes/",
     "generate-types": "json2ts -i src/schema/themes.json -o src/types/zed-theme.d.ts"
   },
   "dependencies": {
